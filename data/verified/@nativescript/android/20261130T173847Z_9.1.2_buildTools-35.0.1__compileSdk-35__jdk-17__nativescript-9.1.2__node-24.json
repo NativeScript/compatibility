@@ -1,0 +1,20 @@
+{
+	"$schema": "https://compatibility.nativescript.org/v1/schemas/verified.json",
+	"package": "@nativescript/android",
+	"version": "9.1.2",
+	"toolchains": {
+		"compileSdk": "35",
+		"buildTools": "35.0.1",
+		"jdk": "17"
+	},
+	"with": {
+		"nativescript": "9.1.2",
+		"node": "24"
+	},
+	"resolved": {
+		"node": "24.22.3",
+		"jdk": "17.0.21.1"
+	},
+	"evidence": "https://github.com/NativeScript/compatibility/actions/runs/46475110753",
+	"recordedAt": "2026-11-30T17:38:47.374Z"
+}
