@@ -1,0 +1,23 @@
+{
+	"$schema": "https://compatibility.nativescript.org/v1/schemas/verified.json",
+	"package": "@nativescript/android",
+	"version": "9.1.2",
+	"toolchains": {
+		"compileSdk": "35",
+		"buildTools": "35.0.1",
+		"jdk": "25"
+	},
+	"with": {
+		"nativescript": "9.1.2",
+		"node": "26"
+	},
+	"resolved": {
+		"node": "26.13.1",
+		"jdk": "25.0.5.1"
+	},
+	"outcome": "failure",
+	"attempts": 2,
+	"signature": "Error: Command ./gradlew failed with exit code 1",
+	"evidence": "https://github.com/NativeScript/compatibility/actions/runs/47882049619",
+	"recordedAt": "2026-12-07T17:54:00.731Z"
+}
